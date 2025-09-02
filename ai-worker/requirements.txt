@@ -1,0 +1,58 @@
+# AI & LLM Framework - Compatible versions for DeepSeek
+langchain==0.2.16
+langchain-openai==0.1.25
+langchain-community==0.2.16
+langgraph==0.1.19
+openai==1.54.0  # Compatible with DeepSeek API
+
+# Database & Storage
+supabase==2.8.0
+sqlalchemy==2.0.35
+asyncpg==0.29.0
+
+# AWS Services
+boto3==1.35.0
+botocore==1.35.0
+
+# Data Validation & Parsing
+pydantic==2.9.0
+pydantic-settings==2.6.0
+
+# Async & HTTP
+asyncio==3.4.3
+aiohttp==3.9.1
+httpx>=0.24.0,<0.25.0
+
+# Environment & Configuration
+python-dotenv==1.0.0
+
+# Logging & Monitoring
+structlog==23.2.0
+
+# Retry & Rate Limiting
+tenacity==8.2.3
+slowapi==0.1.9  # Rate limiting for FastAPI
+
+# Utilities
+python-dateutil==2.8.2
+uuid==1.30
+
+# Text Processing
+markdown==3.5.1
+beautifulsoup4==4.12.2
+
+# Development Dependencies
+pytest==7.4.3
+pytest-asyncio==0.21.1
+pytest-cov==4.1.0
+pytest-mock==3.12.0
+
+# Code Quality
+black==23.11.0
+isort==5.12.0
+flake8==6.1.0
+mypy==1.7.1
+
+# Type Stubs
+types-python-dateutil==2.8.19.14
+types-requests==2.31.0.10

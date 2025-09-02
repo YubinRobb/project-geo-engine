@@ -1,0 +1,50 @@
+{
+  "name": "geo-engine",
+  "version": "1.0.0",
+  "description": "AI-Assisted Content Strategy & Generation Platform",
+  "private": true,
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
+  "scripts": {
+    "dev": "concurrently \"npm run dev:frontend\" \"npm run dev:backend\"",
+    "dev:frontend": "cd frontend && npm run dev",
+    "dev:backend": "cd backend && npm run dev",
+    "build": "npm run build:frontend && npm run build:backend",
+    "build:frontend": "cd frontend && npm run build",
+    "build:backend": "cd backend && npm run build",
+    "test": "npm run test:frontend && npm run test:backend",
+    "test:frontend": "cd frontend && npm run test",
+    "test:backend": "cd backend && npm run test",
+    "lint": "npm run lint:frontend && npm run lint:backend",
+    "lint:frontend": "cd frontend && npm run lint",
+    "lint:backend": "cd backend && npm run lint",
+    "setup": "npm run setup:frontend && npm run setup:backend && npm run setup:ai-worker",
+    "setup:frontend": "cd frontend && npm install",
+    "setup:backend": "cd backend && python -m venv venv && source venv/bin/activate && pip install -r requirements.txt",
+    "setup:ai-worker": "cd ai-worker && python -m venv venv && source venv/bin/activate && pip install -r requirements.txt",
+    "clean": "rm -rf node_modules frontend/node_modules backend/venv ai-worker/venv",
+    "reset": "npm run clean && npm install && npm run setup"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=8.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-org/project-geo-engine.git"
+  },
+  "keywords": [
+    "ai",
+    "content-generation",
+    "geo",
+    "seo",
+    "marketing"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}
